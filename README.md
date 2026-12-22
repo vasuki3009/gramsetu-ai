@@ -184,7 +184,7 @@ On Gemini's free tier, answers often failed with 503 and 429 errors, and my firs
 | Frontend | React 18, Vite 5, Tailwind CSS 3, React Router 6, axios | Tamil-first web app |
 | Build & run | Maven 3.9, Docker, Docker Compose | Local stack and container image |
 | Hosting | Vercel (frontend); Render free plan (backend, Docker + in-memory H2) | Deployment |
-| Testing | JUnit 5, Mockito, Spring MockMvc | Unit and web-layer tests |
+| Testing | JUnit 5, Mockito, Spring MockMvc | 350+ backend unit and web-layer tests |
 
 ## Getting started
 
